@@ -1,0 +1,4 @@
+position_code,door_type_code,plot_building,floor,layout_type,opening_width_mm,opening_height_mm,wall_depth_mm,ffl_allowance_mm,swing_handing_exterior,finish_plate_sku,pa66_thermal_break,glazing_spec,lock_spec,crate_mark_note,batch_phase
+P01-GF-01,D1-EQ,Plot 01,Ground Floor,Equal Double Door,1950,2450,280,45,Inswing / Right Leaf Active,OEM-BZ-04,Optional PA66,Solid Cast Leaf,Standard Multipoint + Buyer Cylinder,P01-GF-01 / Phase 1,Phase 1
+P02-GF-01,D2-GLZ,Plot 02,Ground Floor,Glazed Double + Transom,2100,2850,300,50,Inswing / Right Leaf Active,RAL-9005-MATT,Optional PA66,Laminated Insulated Obscure (Interior Bead),Buyer Smart Lock Sample #SL-02,P02-GF-01 / Knock-down Transom,Phase 1
+P03-GF-01,D3-UNQ,Plot 03,Ground Floor,Unequal Double Pair,1580,2400,260,40,Outswing / Left Leaf Active,OEM-WG-02,No,Solid Carved Leaf,Standard Mechanical Mortise,P03-GF-01 / Phase 2,Phase 2

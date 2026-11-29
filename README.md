@@ -1,0 +1,52 @@
+# Jingyi Doors Technical Specifications & OEM Engineering Templates
+
+Public technical documentation, door schedule templates, and pre-production engineering checklists for custom cast aluminium double entrance doors and offset pivot doors manufactured by **Zhejiang Jingyi Door Industry Co., Ltd. (Jingyi Doors)**.
+
+- **Factory Website (EN):** [https://jingyidoors.com/en/](https://jingyidoors.com/en/)
+- **Double Entrance Door Showcase:** [https://jingyidoors.com/en/double-doors/](https://jingyidoors.com/en/double-doors/)
+- **OEM & Private-Label Buyer's Guide:** [https://jingyidoors.com/en/oem-double-entrance-doors-china-factory/](https://jingyidoors.com/en/oem-double-entrance-doors-china-factory/)
+- **Overseas Project Buyer's Guide (9-page PDF):** [Download PDF](https://jingyidoors.com/downloads/jingyi-doors-overseas-project-buyers-guide-2026.pdf)
+- **Purchase Confirmation Sheet (Bilingual Excel):** [Download XLSX](https://jingyidoors.com/downloads/jingyi-doors-purchase-confirmation-sheet-zh-en.xlsx)
+
+---
+
+## Company Facts (Verified Legal Entity)
+
+| Field | Specification |
+|---|---|
+| **Legal Manufacturer** | Zhejiang Jingyi Door Industry Co., Ltd. (浙江景义门业有限公司) |
+| **Brand Name** | Jingyi Doors |
+| **Unified Social Credit Code** | `91330723MACHG51YXA` |
+| **Established** | 2023 (founder's family has made entrance doors since 1998) |
+| **Factory Address** | No. 1 Mudan Road, Baihuashan Industrial Zone, Wuyi County, Jinhua, Zhejiang 321200, China |
+| **Export Contact** | WhatsApp `+86 156 5891 0546` / Email `sales@jingyidoors.com` |
+| **Live Workshop Video Tours** | Monday–Saturday, 14:00–18:00 Beijing time (by appointment on WhatsApp) |
+
+---
+
+## Standard Structural & Production Capabilities
+
+Every custom door is built strictly to the order's signed shop drawing and specification sheet:
+
+| Specification | Production Boundary / Standard Build | Notes |
+|---|---|---|
+| **Cast / Carved Double Entrance Doors** | Equal pairs, unequal pairs, sidelights, transoms, arched heads, four-leaf layouts up to **3,000 × 6,000 mm** | Project-specific confirmation near maximum spans |
+| **Offset Pivot Entrance Doors** | Custom pivot configurations up to **4,000 × 8,000 mm** | Requires heavy floor bearing & container load planning |
+| **Outer Face Materials** | Cast aluminium plates or whole-sheet carved aluminium plates | Selected carved series use 5-series primary aluminium (supplier certificate `5052-H112`) |
+| **Internal Core Structure** | 2.0 mm galvanised steel square-tube skeleton + 1.0 mm galvanised steel one-piece core panel | Aluminium honeycomb or insulating foam infill specified per order |
+| **Surface Treatment** | Nine-stage surface treatment with two high-temperature curings | Confirmed via signed duplicate physical colour sample plates |
+| **Thermal Break Option** | Optional **PA66 polyamide thermal-break strips** in aluminium profiles | Optional on any layout; U-values (K values) are not pre-declared — order-based testing can be arranged where required |
+| **Standard Export Lead Time** | **35–45 days** after final drawing approval and deposit | Payment terms: 50% deposit, 50% balance before shipment |
+| **Export Incoterms & Crating** | **EXW (Wuyi)** or **FOB (Chinese port)**; ISPM 15 wooden export crates | Local installers fit from factory drawings with remote factory guidance |
+
+> **Compliance Notice:** This repository claims no CE, EN 1627, UL/CSA, AS, GB 17565, or fire-rated certifications, and publishes no whole-door U-value / K-value test figures or pricing. All structural options, hardware preparations, and order-specific third-party tests are settled in writing per order.
+
+---
+
+## Repository Contents
+
+- [`docs/double-door-sizing-and-clearance-guide.md`](./docs/double-door-sizing-and-clearance-guide.md) — Clear walk-through calculations, container doorway height limits, and equal vs unequal vs sidelight layout rules.
+- [`docs/oem-and-hardware-preparation-guide.md`](./docs/oem-and-hardware-preparation-guide.md) — Colour batch control with signed master plates, buyer-supplied lock templating, and country-of-origin / importer checklists.
+- [`docs/site-measurement-and-precheck-template.md`](./docs/site-measurement-and-precheck-template.md) — 12-item architectural & site pre-check checklist prior to shop drawing release.
+- [`templates/door-schedule-template.csv`](./templates/door-schedule-template.csv) — Multi-villa project door schedule CSV with type codes, position codes, handing, frame depth, and shipping mark references.
+- [`LICENSE`](./LICENSE) — MIT License.
