@@ -19,8 +19,8 @@ Public technical documentation, door schedule templates, and pre-production engi
 | **Unified Social Credit Code** | `91330723MACHG51YXA` |
 | **Established** | 2023 (founder's family has made entrance doors since 1998) |
 | **Factory Address** | No. 1 Mudan Road, Baihuashan Industrial Zone, Wuyi County, Jinhua, Zhejiang 321200, China |
-| **Export Contact** | WhatsApp `+86 156 5891 0546` / Email `sales@jingyidoors.com` |
-| **Live Workshop Video Tours** | Monday–Saturday, 14:00–18:00 Beijing time (by appointment on WhatsApp) |
+| **Export Contact** | WhatsApp `+86 156 5891 0546` / WeChat `15658471913` / Email `sales@jingyidoors.com` |
+| **Live Workshop Video Tours** | Monday–Saturday, 14:00–18:00 Beijing time (by appointment on WhatsApp or WeChat `15658471913`) |
 
 ---
 
