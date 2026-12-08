@@ -3,9 +3,11 @@
 Public technical documentation, door schedule templates, and pre-production engineering checklists for custom cast aluminium double entrance doors and offset pivot doors manufactured by **Zhejiang Jingyi Door Industry Co., Ltd. (Jingyi Doors)**.
 
 - **Factory Website (EN):** [https://jingyidoors.com/en/](https://jingyidoors.com/en/)
+- **Russian & Central Asia Portal (RU):** [https://jingyidoors.com/ru/](https://jingyidoors.com/ru/) ([Технические спецификации на русском — `README.ru.md`](./README.ru.md))
 - **Double Entrance Door Showcase:** [https://jingyidoors.com/en/double-doors/](https://jingyidoors.com/en/double-doors/)
 - **OEM & Private-Label Buyer's Guide:** [https://jingyidoors.com/en/oem-double-entrance-doors-china-factory/](https://jingyidoors.com/en/oem-double-entrance-doors-china-factory/)
-- **Overseas Project Buyer's Guide (9-page PDF):** [Download PDF](https://jingyidoors.com/downloads/jingyi-doors-overseas-project-buyers-guide-2026.pdf)
+- **Overseas Project Buyer's Guide (9-page PDF, EN/ZH):** [Download PDF](https://jingyidoors.com/downloads/jingyi-doors-overseas-project-buyers-guide-2026.pdf)
+- **Russian Buyer's Guide (6-page PDF, RU):** [Скачать PDF (RU)](https://jingyidoors.com/downloads/jingyi-doors-ru-buyers-guide-2026.pdf)
 - **Purchase Confirmation Sheet (Bilingual Excel):** [Download XLSX](https://jingyidoors.com/downloads/jingyi-doors-purchase-confirmation-sheet-zh-en.xlsx)
 
 ---
