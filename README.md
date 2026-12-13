@@ -12,6 +12,18 @@ Public technical documentation, door schedule templates, and pre-production engi
 
 ---
 
+## What should I send for a double or four-leaf entrance?
+
+For a first layout review, send one outside photo, the delivery city and the approximate wall opening **width × height in millimetres**. Label the dimensions as rough or finished. The width across the wall opening is different from the clear passage when one leaf is open.
+
+| What you need to decide | What to mark on the photo or drawing | Next step |
+|---|---|---|
+| Equal or unequal double doors | Mark the leaf used every day, the direction it swings and the passage you need with the other leaf closed. | [Compare double-door layouts](https://jingyidoors.com/en/double-doors/?utm_source=github&utm_campaign=jy_double_a1) |
+| Four leaves for a wide opening | Mark the everyday pair, which outer leaves should move and whether any side panels can be fixed. | [Review four-leaf configurations](https://jingyidoors.com/en/four-leaf-entrance-doors/?utm_source=github&utm_campaign=jy_four_a1) |
+| A first OEM sample or a repeat order | Give one representative opening, the destination market, estimated quantity and any lock or packing requirements. | [Prepare an OEM sample enquiry](https://jingyidoors.com/en/oem-double-entrance-doors-china-factory/?utm_source=github&utm_campaign=jy_oem_a1) |
+
+For multiple openings, use [one schedule row per door position](./templates/door-schedule-template.csv). A builder can start with one typical opening before completing the [site measurement checklist](./docs/site-measurement-and-precheck-template.md). Confirm final dimensions on the shop drawing before production.
+
 ## Company Facts (Verified Legal Entity)
 
 | Field | Specification |
