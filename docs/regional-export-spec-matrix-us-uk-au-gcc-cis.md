@@ -1,0 +1,24 @@
+# Regional Export Specification Matrix: US/Canada, UK, Australia, Middle East & RU/CIS
+
+Engineering quick-reference for overseas dealers, architects, custom home builders and consolidation buyers sourcing custom cast aluminium armoured double entrance doors directly from **Zhejiang Jingyi Door Industry Co., Ltd. (Jingyi Doors)** in Wuyi, Zhejiang, China.
+
+| Destination Market | Dominant Layouts & Sizes | Climate & Finish Priorities | Logistics & Verification Focus | Official Jingyi Regional Guide |
+|---|---|---|---|---|
+| **North America (US & Canada)** | Equal double (72"–84" × 96"–108"), arched transom pairs, iron-door rust replacements | Nine-stage two-bake fluorocarbon finish for FL/TX/CA UV & coastal salt air; optional PA66 thermal break for northern US / Canada | Reconcile ANSI/BHMA handing (LH/RH/LHR/RHR) on shop drawings; ship US lock sample to Wuyi for CNC mortising; ISPM 15 wood crating (U.S. CBP WPM compliant) | [North America Double Entrance Doors](https://jingyidoors.com/en/north-america-double-entrance-doors/) |
+| **United Kingdom** | Unequal (mother-and-son) & equal double pairs for Georgian/contemporary villas | Coastal rain/wind exposure, threshold drainage sill detailing, 304/316 exterior hardware finishes, optional PA66 thermal break | Reconcile BS/EN vs China handing; check narrow residential crane/curbside delivery access; FOB Ningbo/Shanghai or EXW Wuyi | [UK Double Entrance Doors](https://jingyidoors.com/en/uk-double-entrance-doors/) |
+| **Australia & New Zealand** | Extra-tall modern flush double doors, four-leaf entries & oversized offset pivots | Heavy coastal salt-air exposure (Sydney, Gold Coast, Perth); pH 6–8 neutral rinsing maintenance; optional PA66 thermal break | Strict timber/packaging biosecurity (ISPM 15 stamped plywood crates); 40HQ doorway check (2,585 mm) for tall leaves | [Australia & NZ Double Entrance Doors](https://jingyidoors.com/en/australia-double-entrance-doors/) |
+| **Middle East (UAE, Saudi Arabia, Qatar, GCC)** | 2,400–3,000 × 3,000–6,000 mm arched, carved relief & four-leaf grand villa entrances | Extreme solar UV & desert dust sealing (multi-layer EPDM); nine-stage two-bake Fuleda fluorocarbon option; optional PA66 thermal break for heavy AC delta | Split transom / KD frame packing for doors above 2,580 mm height; frequent Yiwu / Foshan building-material container consolidation | [Middle East Villa Double Entrance Doors](https://jingyidoors.com/en/middle-east-villa-double-entrance-doors/) |
+| **Russia, Kazakhstan, Uzbekistan & Kyrgyzstan** | Cottage insulated single, unequal & double doors (1,500–2,400 × 2,200–2,800 mm) | Sub-zero winter condensation control with optional **PA66 polyamide thermal-break profiles** and multi-contour EPDM seals | EXW Wuyi delivery direct to buyer's cargo warehouse in Yiwu, Foshan or Urumqi (Khorgos / Alashankou / Kashgar corridors); primary contact WeChat `+86 156 5847 1913` & Telegram | [Русский портал и доставка (RU)](https://jingyidoors.com/ru/dostavka-dverey-iz-kitaya-rossiya-kazakhstan-uzbekistan/) |
+
+## Key Engineering Resources on jingyidoors.com
+
+- **Workshop Models (88 Double/Four-Leaf/Arched Designs):** [https://jingyidoors.com/en/double-doors/](https://jingyidoors.com/en/double-doors/)
+- **148 Finish Swatches (Fluorocarbon, 5D Transfer, Sintered Stone):** [https://jingyidoors.com/en/finishes/](https://jingyidoors.com/en/finishes/)
+- **48 Architectural Handle & Pull Sets:** [https://jingyidoors.com/en/handles/](https://jingyidoors.com/en/handles/)
+- **Structural Hardware (120–135 3D Hinges, Flush Bolts, Locks, Pivots):** [https://jingyidoors.com/en/hardware/](https://jingyidoors.com/en/hardware/)
+- **Equal vs Unequal Double Entrance Doors Engineering Comparison:** [https://jingyidoors.com/en/equal-vs-unequal-double-entrance-doors/](https://jingyidoors.com/en/equal-vs-unequal-double-entrance-doors/)
+- **684-Order Wuyi Factory Data Benchmark (Edge Profiles, Hinges, Locks):** [https://jingyidoors.com/en/villa-door-factory-data-edge-profiles-hinges-locks/](https://jingyidoors.com/en/villa-door-factory-data-edge-profiles-hinges-locks/)
+- **Verifying a Wuyi Door Factory & Live Video Tour From Yiwu:** [https://jingyidoors.com/en/visiting-and-auditing-a-wuyi-door-factory-from-yiwu/](https://jingyidoors.com/en/visiting-and-auditing-a-wuyi-door-factory-from-yiwu/)
+- **Unified Social Credit Code Verification Guide (`91330723MACHG51YXA`):** [https://jingyidoors.com/en/chinese-unified-social-credit-code-explained/](https://jingyidoors.com/en/chinese-unified-social-credit-code-explained/)
+
+> **Compliance Notice:** Zhejiang Jingyi Door Industry Co., Ltd. claims no CE, EN 1627, UL/CSA, AS, GB 17565, GOST 31173, EAEU/EAC, or fire-resistance ratings and publishes no blanket U-value / K-value figures or prices. Order-specific testing and specifications are confirmed in writing before production.

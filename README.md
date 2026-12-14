@@ -59,8 +59,18 @@ Every custom door is built strictly to the order's signed shop drawing and speci
 
 ## Repository Contents
 
-- [`docs/double-door-sizing-and-clearance-guide.md`](./docs/double-door-sizing-and-clearance-guide.md) — Clear walk-through calculations, container doorway height limits, and equal vs unequal vs sidelight layout rules.
-- [`docs/oem-and-hardware-preparation-guide.md`](./docs/oem-and-hardware-preparation-guide.md) — Colour batch control with signed master plates, buyer-supplied lock templating, and country-of-origin / importer checklists.
-- [`docs/site-measurement-and-precheck-template.md`](./docs/site-measurement-and-precheck-template.md) — 12-item architectural & site pre-check checklist prior to shop drawing release.
+### Free Architectural CAD / DXF Drawings & CSI 08 11 16 Specification (`cad/`)
+- [`cad/jingyi-equal-double-door-2000x2600-detail.dxf`](./cad/jingyi-equal-double-door-2000x2600-detail.dxf) — AutoCAD R12 DXF elevation + plan section for equal cast aluminium double entrance door (2,000 × 2,600 mm).
+- [`cad/jingyi-unequal-double-door-1500x2500-detail.dxf`](./cad/jingyi-unequal-double-door-1500x2500-detail.dxf) — AutoCAD R12 DXF elevation + plan section for unequal (mother-and-son) double entrance door (1,500 × 2,500 mm).
+- [`cad/jingyi-four-leaf-villa-door-3000x3000-detail.dxf`](./cad/jingyi-four-leaf-villa-door-3000x3000-detail.dxf) — AutoCAD R12 DXF elevation + plan section for four-leaf grand villa entrance door (3,000 × 3,000 mm).
+- [`cad/jingyi-arched-double-door-sidelights-2800x3200-detail.dxf`](./cad/jingyi-arched-double-door-sidelights-2800x3200-detail.dxf) — AutoCAD R12 DXF elevation + plan section for arched double door with fixed glazed sidelights (2,800 × 3,200 mm).
+- [`cad/jingyi-csi-08-11-16-cast-aluminium-armoured-doors-spec.txt`](./cad/jingyi-csi-08-11-16-cast-aluminium-armoured-doors-spec.txt) — Editable CSI MasterFormat Section 08 11 16 3-part architectural specification.
+
+### Factory Data, Engineering Guides & Schedules (`data/`, `docs/`, `templates/`)
+- [`data/wuyi-684-order-benchmark.csv`](./data/wuyi-684-order-benchmark.csv) — Open statistical summary from 684 custom Wuyi villa door shop drawings (edge trims, hinge load types, heights ≥ 2,400/2,800 mm, lock choices; full analysis at [jingyidoors.com/en/villa-door-factory-data-edge-profiles-hinges-locks/](https://jingyidoors.com/en/villa-door-factory-data-edge-profiles-hinges-locks/)).
+- [`docs/regional-export-spec-matrix-us-uk-au-gcc-cis.md`](./docs/regional-export-spec-matrix-us-uk-au-gcc-cis.md) — Export & handing matrix for North America, UK, Australia/NZ, Middle East (GCC) and Russia/Central Asia.
+- [`docs/double-door-sizing-and-clearance-guide.md`](./docs/double-door-sizing-and-clearance-guide.md) — Clear walk-through calculations, container doorway height limits, and [equal vs unequal vs sidelight layout rules](https://jingyidoors.com/en/equal-vs-unequal-double-entrance-doors/).
+- [`docs/oem-and-hardware-preparation-guide.md`](./docs/oem-and-hardware-preparation-guide.md) — Colour batch control with signed master plates ([148 finishes](https://jingyidoors.com/en/finishes/)), [48 architectural handles](https://jingyidoors.com/en/handles/), [structural hardware](https://jingyidoors.com/en/hardware/), and buyer-supplied lock templating.
+- [`docs/site-measurement-and-precheck-template.md`](./docs/site-measurement-and-precheck-template.md) — 12-item architectural & site pre-check checklist prior to shop drawing release, plus [Wuyi factory verification & live video audit](https://jingyidoors.com/en/visiting-and-auditing-a-wuyi-door-factory-from-yiwu/).
 - [`templates/door-schedule-template.csv`](./templates/door-schedule-template.csv) — Multi-villa project door schedule CSV with type codes, position codes, handing, frame depth, and shipping mark references.
 - [`LICENSE`](./LICENSE) — MIT License.

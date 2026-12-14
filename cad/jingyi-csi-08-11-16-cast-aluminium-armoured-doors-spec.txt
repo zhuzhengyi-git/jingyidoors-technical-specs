@@ -1,0 +1,202 @@
+================================================================================
+SECTION 08 11 16 - CUSTOM CAST ALUMINIUM ARMOURED ENTRANCE DOORS
+CSI MasterFormat 3-Part Architectural Guide Specification (2026 Edition)
+================================================================================
+
+Basis-of-Design Manufacturer:
+  Zhejiang Jingyi Door Industry Co., Ltd. (Jingyi Doors)
+  Unified Social Credit Code: 91330723MACHG51YXA
+  Factory Address: No. 1 Mudan Road, Baihuashan Industrial Zone,
+                   Wuyi County, Jinhua, Zhejiang 321200, China
+  Technical Desk:  https://jingyidoors.com/en/double-doors/
+                   Email: sales@jingyidoors.com
+                   WhatsApp & Telegram: +86 156 5891 0546
+                   WeChat (China sourcing / forwarders): +86 156 5847 1913
+
+Specifier Note:
+  This guide specification assists architects, custom home builders, project
+  contractors and trade buyers in specifying custom cast aluminium armoured
+  single, unequal double, equal double, four-leaf, arched, glazed sidelight
+  and offset pivot villa entrance doors. All structural options, glazing
+  build-ups, finishes, hardware preparations and any project-specific
+  third-party testing shall be settled in writing in the signed order
+  specification sheet and approved shop drawing prior to production.
+
+--------------------------------------------------------------------------------
+PART 1 - GENERAL
+--------------------------------------------------------------------------------
+
+1.1  SUMMARY
+     A. Section Includes:
+        1. Factory-customised cast or CNC-carved aluminium armoured entrance
+           door assemblies, including frames, door leaves, optional sidelights
+           and transoms, thresholds, weatherstripping and architectural
+           hardware preparations.
+        2. Layouts covered:
+           a. Equal double entrance doors (up to 3,000 x 6,000 mm).
+           b. Unequal (mother-and-son) double entrance doors.
+           c. Four-leaf and multi-leaf grand villa entrance assemblies.
+           d. Arched-head double doors with fixed sidelights and transoms.
+           e. Offset pivot entrance doors (up to 4,000 x 8,000 mm).
+           f. Cast aluminium courtyard double gates.
+
+1.2  REFERENCE STANDARDS & COMPLIANCE BOUNDARY
+     A. Raw Material & Coating References (as specified per order):
+        1. GB/T 3880.2: Wrought aluminium and aluminium alloy plates, sheets
+           and strips (5052-H112 primary aluminium sheet available on selected
+           carved series per supplier mill certificate).
+        2. GB/T 23615.1: Polyamide (PA66) thermal barrier strips for
+           architectural aluminium profiles (when thermal-break option is
+           selected).
+        3. IPPC ISPM 15: Regulation of wood packaging material in international
+           trade (export crates).
+     B. Project-Specific Testing & Certification Notice:
+        1. Standard factory orders do not carry pre-declared whole-door
+           U-values (K-values), CE marking, EN 1627 resistance classes,
+           UL/CSA listings, AS/NZS ratings, GB 17565 security grades, or
+           fire-resistance ratings.
+        2. Where a project jurisdiction or tender requires measured thermal
+           (U/K-value), air/water/wind or mechanical performance, specify
+           order-based third-party accredited laboratory testing (CNAS /
+           ILAC-recognised or destination-country lab) prior to contract
+           execution.
+
+1.3  SUBMITTALS
+     A. Product Data & Shop Drawings:
+        1. Manufacturer's CAD shop drawings showing rough opening dimensions,
+           finished floor datum, frame depth, swing direction/handing
+           (US/EU/China notation reconciled), clear walk-through width with
+           active leaf at 90 degrees, hinge/pivot locations, lock cut-outs
+           and wall anchoring points.
+     B. Physical Samples:
+        1. Duplicate signed finish sample plates (one retained by buyer, one
+           retained on the Wuyi factory floor for batch colour matching).
+     C. Factory Verification (Optional Prior to Deposit):
+        1. Unified Social Credit Code record verification (91330723MACHG51YXA)
+           and live workshop video walkthrough (Monday-Saturday, 14:00-18:00
+           Beijing time).
+
+1.4  DELIVERY, STORAGE, AND HANDLING
+     A. Export Packaging: Six-sided enclosed export plywood crates (ISPM 15
+        compliant where solid wood skids are used), with internal edge guards,
+        moisture barrier and vertical transport bracing.
+     B. Oversized Height Planning: For assemblies exceeding standard 20ft/40ft
+        GP or 40ft HC container doorway clear heights (approx. 2,280 mm GP /
+        2,580 mm HC), specify knock-down (KD) frame assembly or split transom
+        construction at drawing stage.
+     C. Incoterms: EXW Wuyi factory (including delivery to buyer's designated
+        consolidation warehouse in Yiwu, Foshan or Urumqi) or FOB Chinese port.
+
+1.5  WARRANTY & LEAD TIME
+     A. Standard Production Lead Time: 35 to 45 calendar days after written
+        shop drawing approval and deposit receipt.
+     B. Manufacturer Warranty: Two (2) years from date of shipment, covering
+        structural fabrication defects under terms stated in the signed order.
+
+--------------------------------------------------------------------------------
+PART 2 - PRODUCTS
+--------------------------------------------------------------------------------
+
+2.1  MANUFACTURER
+     A. Basis-of-Design: Zhejiang Jingyi Door Industry Co., Ltd. (Jingyi Doors),
+        Wuyi County, Jinhua, Zhejiang, China. (Founder's family has made
+        entrance doors since 1998.)
+
+2.2  DOOR LEAF & CORE CONSTRUCTION
+     A. Exterior Face Panel:
+        1. Cast aluminium relief panel or CNC-carved solid aluminium plate
+           (selected carved series in 5052-H112 alloy); thickness and relief
+           depth confirmed per order drawing.
+        2. Specifier Engineering Note (from 684 Wuyi custom orders): For thick
+           carved exterior plates (>= 8 mm), specify a positive mechanical
+           retaining trim profile (narrow 6 mm edge trim or stepped large trim)
+           rather than adhesive-only frameless mounting.
+     B. Interior Structural Core (Standard Armoured Build, confirmed per order):
+        1. Internal skeleton: 2.0 mm galvanised steel square-tube framework.
+        2. Core cladding: 1.0 mm one-piece galvanised steel core sheet.
+        3. Core infill: Aluminium honeycomb or insulating foam board as
+           designated in the order specification sheet.
+     C. Thermal-Break Frame Option:
+        1. Optional PA66 polyamide thermal-break strips integrated into
+           aluminium door and frame profiles (available on any layout,
+           including the Jingyi SkyArc arched-frame system).
+
+2.3  SURFACE FINISHING (NINE-STAGE PROCESS)
+     A. Standard Nine-Stage Coating Sequence (Two High-Temperature Curings):
+        1. Chemical phosphating pretreatment.
+        2. First mechanical sanding and surface preparation.
+        3. High-levelling powder primer application.
+        4. First high-temperature curing bake.
+        5. Second precision sanding.
+        6. Architectural topcoat application (fluorocarbon paint system such
+           as Fuleda when specified, or custom metallic/bronze/matte finish).
+        7. Second high-temperature curing bake.
+        8. Protective clear coat application.
+        9. Optical inspection and finish verification against signed master
+           colour plate.
+     B. Dual-Face & Interior Options:
+        1. Exterior weather-grade nine-stage fluorocarbon finish paired with
+           matching interior aluminium, 5D woodgrain/stone transfer, or
+           architectural sintered stone panel (see 148 swatches at
+           https://jingyidoors.com/en/finishes/).
+
+2.4  GLAZING (WHERE SCHEDULED)
+     A. Insulated double or triple tempered glass units (e.g. 5+15A+5 mm
+        tempered clear, ultra-clear, Low-E, laminated, or decorative Privacy
+        options) with optional cast aluminium decorative grilles. Exact glass
+        build-up and cleaning access confirmed on shop drawing.
+
+2.5  HARDWARE & SEALS
+     A. Hinges & Load Bearing:
+        1. Heavy-duty 3D concealed hinges (120 / 125 / 135 series) or exposed
+           heavy-duty architectural hinges matched to calculated leaf weight
+           and edge trim (four-leaf and large-trim doors typically require
+           exposed heavy hinges).
+        2. Offset pivot assemblies for oversized openings up to 4,000 x
+           8,000 mm (verify floor pit depth and overhead steel beam load).
+     B. Locking & Security Hardware:
+        1. Multipoint mechanical or automatic locks (Yinhe G62 / G71 or
+           buyer-specified European-profile systems), concealed top/bottom
+           flush bolts on passive leaf, adjustable strike boxes, anti-drill
+           cylinder escutcheons and armoured cable transfer loops for smart
+           locks.
+        2. Buyer-Supplied Smart Locks: Physical lock body and mortise template
+           must be received at the Wuyi factory prior to CNC cut-out
+           fabrication.
+     C. Perimeter Weather Seals:
+        1. Multi-layer EPDM compression gaskets (Ruilongte EPDM on record)
+           around frame perimeter and meeting stile astragal; sill threshold
+           drainage detailed per site exposure.
+
+--------------------------------------------------------------------------------
+PART 3 - EXECUTION
+--------------------------------------------------------------------------------
+
+3.1  SITE VERIFICATION & PRE-INSTALLATION
+     A. Buyer / General Contractor shall verify rough wall opening width,
+        height, plumbness, finished floor elevation (FFE including tile/stone
+        and underfloor heating), and structural jamb substrate (solid concrete,
+        grouted masonry, or reinforced structural steel) prior to approving
+        production drawings.
+
+3.2  INSTALLATION
+     A. Installation shall be performed by the buyer's qualified local
+        installation crew strictly following Jingyi Doors installation drawings
+        with remote video/technical guidance from the Wuyi engineering team.
+        (Manufacturer does not dispatch on-site crews overseas.)
+     B. Dry-fit, plumb, anchor mechanically into solid structural substrate,
+        and verify smooth leaf swing, gasket compression, flush-bolt engagement
+        and deadbolt alignment BEFORE any perimeter grouting or final trim
+        sealing. Do not inject wet cement mortar directly against unbraced
+        aluminium frames.
+
+3.3  CLEANING & MAINTENANCE
+     A. Remove protective transit film promptly after installation (do not
+        leave protective film baked under direct sunlight).
+     B. Clean powder/fluorocarbon surfaces periodically with mild pH-neutral
+        detergent (pH 6-8) and soft cloth, increasing rinse frequency in
+        coastal salt-air environments.
+
+================================================================================
+END OF SECTION 08 11 16
+================================================================================
