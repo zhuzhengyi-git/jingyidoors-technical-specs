@@ -3,6 +3,9 @@
 Public technical documentation, door schedule templates, and pre-production engineering checklists for custom cast aluminium double entrance doors and offset pivot doors manufactured by **Zhejiang Jingyi Door Industry Co., Ltd. (Jingyi Doors)**.
 
 - **Factory Website (EN):** [https://jingyidoors.com/en/](https://jingyidoors.com/en/)
+- **Open Engineering & CAD Web Portal (GitHub Pages):** [https://zhuzhengyi-git.github.io/jingyidoors-technical-specs/](https://zhuzhengyi-git.github.io/jingyidoors-technical-specs/)
+- **Open Research Dataset & DOI (Zenodo / CERN):** [`10.5281/zenodo.25233655`](https://doi.org/10.5281/zenodo.25233655) ([View Record](https://zenodo.org/records/25233655))
+- **Permanent PDF & DXF Mirrors (Internet Archive):** [2026 Architectural Spec Book + 4 DXF Pack](https://archive.org/details/jingyi-doors-architectural-cad-spec-book-2026) · [2026 OEM Dealer Playbook + RU Guide](https://archive.org/details/jingyi-doors-oem-dealer-playbook-2026)
 - **Russian & Central Asia Portal (RU):** [https://jingyidoors.com/ru/](https://jingyidoors.com/ru/) ([Технические спецификации на русском — `README.ru.md`](./README.ru.md))
 - **Double Entrance Door Showcase:** [https://jingyidoors.com/en/double-doors/](https://jingyidoors.com/en/double-doors/)
 - **Free Door Opening & 40HQ Crate Calculator (mm / inches):** [https://jingyidoors.com/en/door-opening-calculator/](https://jingyidoors.com/en/door-opening-calculator/)
